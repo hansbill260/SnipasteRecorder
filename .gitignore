@@ -1,0 +1,37 @@
+# Build products and local dependencies
+/bin/
+/obj/
+/dist/
+*.exe
+*.dll
+*.pdb
+*.backup
+*.zip
+*.7z
+
+# Capture output, local settings and personal files
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.aac
+*.jpg
+*.jpeg
+*.png
+!/docs/preview.png
+!/docs/modes.png
+!/docs/toolbar.png
+settings.txt
+.env
+.env.*
+*.log
+*.tmp
+
+# Windows and editor files
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+Thumbs.db
+Desktop.ini
