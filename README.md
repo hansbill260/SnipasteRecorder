@@ -1,10 +1,20 @@
 # 录屏助手 · SnipasteRecorder
 
+**简体中文** | [English](README.en.md)
+
+**[下载 Windows x64 便携版](https://github.com/hansbill260/SnipasteRecorder/releases/latest)** · [直接下载 1.7.0 ZIP](https://github.com/hansbill260/SnipasteRecorder/releases/download/v1.7.0/SnipasteRecorder-1.7.0-win-x64.zip)
+
 一款用 C# 和 Windows Forms 编写的 Windows 桌面工具。按 **F1** 框选截图或切换到录屏，按 **F3** 将剪贴板里的图片贴在桌面上。录屏时可以边讲解边画线、写字，电脑声音和麦克风可分别开启，也可以混录。
 
 ![用模拟数据演示选区、折线、编号、箭头和文字标注](docs/preview.png)
 
-当前版本 **1.7.0**。这是独立开发的非官方项目，使用内置截图、贴图和标注功能无需安装 Snipaste。录屏时通过独立进程调用 FFmpeg。仓库只提供源码、构建脚本、测试和示例图，不包含 Snipaste 或 FFmpeg 的程序文件。
+## 直接使用
+
+1. 在 [Releases](https://github.com/hansbill260/SnipasteRecorder/releases/latest) 下载 `SnipasteRecorder-1.7.0-win-x64.zip`。运行环境为 Windows x64 和 .NET Framework 4.8，已在 Windows 11 x64 测试。
+2. 解压整个压缩包，双击 `SnipasteRecorder.exe`。便携版已附带精简版 `ffmpeg.exe`，请将两个程序放在同一目录。无需安装 Snipaste。
+3. 按 **F1** 截图，按 **F3** 贴图，或按 **Ctrl + Alt + R** 框选录屏。按 **1** 切换电脑声音，按 **2** 切换麦克风，再按 **Enter** 开始录制。
+
+这是独立开发的非官方项目。录屏时通过独立进程调用 FFmpeg。GitHub 自动生成的 Source code 压缩包供开发者编译，未包含可执行程序。
 
 ## 从源码运行
 
@@ -102,4 +112,4 @@
 
 ## 许可证
 
-本项目采用 [MIT 许可证](LICENSE)。FFmpeg 和 Snipaste 是独立的第三方软件，各自遵循自己的许可证。
+录屏助手采用 [MIT 许可证](LICENSE)。便携版中的 FFmpeg 9.1 包含 libx264，适用 GPL v2 或更高版本。可在[同一发布页](https://github.com/hansbill260/SnipasteRecorder/releases/tag/v1.7.0)下载 `FFmpeg-9.1-x264-source.zip`，其中包含对应源码、补丁和构建说明。Snipaste 是独立的第三方软件，未随本项目分发。
